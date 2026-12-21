@@ -1,0 +1,659 @@
+2026-11-04 18:26:08 NeuralMag:INFO [1;37;32m[NeuralMag] Version 1.0.0[0m
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['5.900']
+2026-11-04 18:26:09 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:26:09 NeuralMag:INFO [1;37;32m[NeuralMag] Backend set to 'torch'.[0m
+2026-11-04 18:26:09 NeuralMag:INFO [1;37;32m[NeuralMag] Set default dtype to 'float64'.[0m
+2026-11-04 18:26:09 NeuralMag:INFO [1;37;32m[State] Generate torch core methods[0m
+2026-11-04 18:26:09 NeuralMag:INFO [1;37;32m[CellFunction] Generate torch core methods[0m
+2026-11-04 18:26:09 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:26:09 NeuralMag:INFO [1;37;32m[VectorFunction] Generate torch core methods[0m
+2026-11-04 18:26:09 NeuralMag:INFO [1;37;32m[ExchangeField] Generate torch core methods[0m
+2026-11-04 18:26:10 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:26:10 NeuralMag:INFO [1;37;32m[Function] Generate torch core methods[0m
+2026-11-04 18:26:10 NeuralMag:INFO [1;37;32m[DemagField] Generate torch core methods[0m
+2026-11-04 18:26:10 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:26:10 NeuralMag:INFO [1;37;32m[VectorCellFunction] Generate torch core methods[0m
+2026-11-04 18:26:10 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:26:10 NeuralMag:INFO [1;37;32m[ExternalField] Generate torch core methods[0m
+2026-11-04 18:26:10 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:26:10 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 5.900: BV-lead waves from one line source: k +20.17-0.065j /um (0.535 fwd) | k -12.86-0.061j /um (0.460 fwd) | k +12.87+0.059j /um (0.003) | k -20.16+0.064j /um (0.002)
+2026-11-04 18:27:12 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:27:12 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:27:12 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:27:12 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:27:12 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:27:12 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:27:12 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 5.900: output lead @ 5.9000 GHz, symmetric class: 3 poles (resid 5.2e-04), pure-launch resid 9.0e-16, cross-power -1.2e-05: k +34.35-0.012j (lam 183 nm, centre 0.00, edge 0.93, F 7.389e-01, sv2 3.0e-04); k +15.73-0.028j (lam 399 nm, centre 1.00, edge 0.01, F 5.065e-01, sv2 1.0e-02); k +14.09+0.004j (lam 446 nm, centre 0.94, edge 0.11, F 5.552e-01, sv2 9.2e-03)
+[ipbend:fan151] 5.900: output lead @ 5.9000 GHz, antisymmetric class: 2 poles (resid 4.3e-04), pure-launch resid 5.0e-16, cross-power -1.1e-05: k +18.48-0.014j (lam 340 nm, centre 0.04, edge 0.03, F 6.662e-01, sv2 5.8e-05); k +34.35-0.012j (lam 183 nm, centre 0.00, edge 0.93, F 7.386e-01, sv2 1.8e-04)
+[ipbend:fan151] channel 5.900: pure-BV launch (sources 260, 270; |c| 3.720/3.413) purity {'+20.17/um': 5.378908290161253e-11, '-12.86/um': 0.999999999946211}; P_inc 1.5975e-01; MSSW bulk mode = m1 (k +15.73/um)
+[ipswitch:fan151] 5.900: E-lead basis BV k -12.84-0.062j; e1 k -20.21+0.021j; EX k +20.19-0.066j; e3 k +12.82+0.011j (pencil resid 1.3e-03); straight reference: T_BV 0.7570, calorimetric T_E 0.7661, exchange share 6.370668778385114e-08
+[ipfan:fan151] calibration 119s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 5.9000 GHz: T_N 0.0249 T_E 0.0004 T_S 0.0249 T_Nc 0.0351 T_Ec 0.0009 T_Sc 0.0351 R 0.8928 loss 0.0361 modes {N_S0: 0.006, N_MS: 0.025, N_S2: 0.001, N_A3: 0.001, N_A4: 0.003, S_S0: 0.006, S_MS: 0.025, S_S2: 0.001, S_A3: 0.001, S_A4: 0.003, E_BV: 0.000, E_EX: 0.001} | 206.1 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['5.920']
+2026-11-04 18:29:35 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:29:35 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:29:35 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:29:35 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:29:35 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:29:35 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:29:35 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 5.920: BV-lead waves from one line source: k +21.14-0.052j /um (0.543 fwd) | k -11.97-0.048j /um (0.456 fwd) | k +11.96+0.061j /um (0.001) | k -21.14+0.063j /um (0.001)
+2026-11-04 18:30:37 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:30:37 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:30:37 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:30:37 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:30:37 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:30:37 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:30:37 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 5.920: output lead @ 5.9200 GHz, symmetric class: 3 poles (resid 4.4e-04), pure-launch resid 6.1e-16, cross-power -1.0e-04: k +34.55-0.012j (lam 182 nm, centre 0.00, edge 0.93, F 7.394e-01, sv2 2.1e-04); k +16.07-0.030j (lam 391 nm, centre 1.00, edge 0.01, F 5.040e-01, sv2 7.8e-03); k +14.39-0.001j (lam 437 nm, centre 0.94, edge 0.11, F 5.591e-01, sv2 1.0e-02)
+[ipbend:fan151] 5.920: output lead @ 5.9200 GHz, antisymmetric class: 2 poles (resid 4.4e-04), pure-launch resid 4.7e-16, cross-power -9.8e-06: k +18.74-0.014j (lam 335 nm, centre 0.04, edge 0.03, F 6.659e-01, sv2 5.6e-05); k +34.54-0.012j (lam 182 nm, centre 0.00, edge 0.93, F 7.391e-01, sv2 1.8e-04)
+[ipbend:fan151] channel 5.920: pure-BV launch (sources 260, 269; |c| 4.215/4.257) purity {'+21.14/um': 4.230900553253906e-11, '-11.97/um': 0.999999999957691}; P_inc 2.0290e-01; MSSW bulk mode = m1 (k +16.07/um)
+[ipswitch:fan151] 5.920: E-lead basis BV k -11.95-0.050j; e1 k -21.13+0.078j; EX k +21.15-0.054j; e3 k +11.97+0.076j (pencil resid 1.5e-03); straight reference: T_BV 0.7998, calorimetric T_E 0.8082, exchange share 4.010609329037144e-08
+[ipfan:fan151] calibration 118s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 5.9200 GHz: T_N 0.1040 T_E 0.0020 T_S 0.1040 T_Nc 0.1439 T_Ec 0.0066 T_Sc 0.1439 R 0.6247 loss 0.0809 modes {N_S0: 0.021, N_MS: 0.104, N_S2: 0.003, N_A3: 0.004, N_A4: 0.011, S_S0: 0.021, S_MS: 0.104, S_S2: 0.003, S_A3: 0.004, S_A4: 0.011, E_BV: 0.002, E_EX: 0.005} | 204.3 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['5.940']
+2026-11-04 18:32:59 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:32:59 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:32:59 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:32:59 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:32:59 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:32:59 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:32:59 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 5.940: BV-lead waves from one line source: k +21.94-0.045j /um (0.554 fwd) | k -11.23-0.041j /um (0.446 fwd) | k +11.23+0.003j /um (0.000) | k -21.94+0.013j /um (0.000)
+2026-11-04 18:34:01 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:34:01 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:34:01 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:34:01 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:34:01 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:34:01 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:34:01 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 5.940: output lead @ 5.9400 GHz, symmetric class: 3 poles (resid 3.8e-04), pure-launch resid 7.0e-16, cross-power -2.0e-04: k +34.74-0.012j (lam 181 nm, centre 0.00, edge 0.93, F 7.399e-01, sv2 1.4e-04); k +16.40-0.033j (lam 383 nm, centre 1.00, edge 0.01, F 5.017e-01, sv2 6.1e-03); k +14.69-0.004j (lam 428 nm, centre 0.94, edge 0.11, F 5.636e-01, sv2 1.2e-02)
+[ipbend:fan151] 5.940: output lead @ 5.9400 GHz, antisymmetric class: 2 poles (resid 4.4e-04), pure-launch resid 5.7e-16, cross-power -9.1e-06: k +18.99-0.014j (lam 331 nm, centre 0.04, edge 0.03, F 6.657e-01, sv2 5.5e-05); k +34.74-0.012j (lam 181 nm, centre 0.00, edge 0.93, F 7.397e-01, sv2 1.7e-04)
+[ipbend:fan151] channel 5.940: pure-BV launch (sources 260, 269; |c| 5.224/5.262) purity {'+21.94/um': 4.468106987097735e-11, '-11.23/um': 0.9999999999553189}; P_inc 2.3797e-01; MSSW bulk mode = m1 (k +16.40/um)
+[ipswitch:fan151] 5.940: E-lead basis BV k -11.22-0.042j; e1 k -21.95+0.077j; EX k +21.96-0.047j; e3 k +11.22+0.023j (pencil resid 1.5e-03); straight reference: T_BV 0.8276, calorimetric T_E 0.8342, exchange share 1.5497447106059215e-08
+[ipfan:fan151] calibration 118s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 5.9400 GHz: T_N 0.1912 T_E 0.0046 T_S 0.1912 T_Nc 0.2473 T_Ec 0.0246 T_Sc 0.2473 R 0.3718 loss 0.1090 modes {N_S0: 0.029, N_MS: 0.191, N_S2: 0.006, N_A3: 0.009, N_A4: 0.012, S_S0: 0.029, S_MS: 0.191, S_S2: 0.006, S_A3: 0.009, S_A4: 0.012, E_BV: 0.005, E_EX: 0.021} | 203.1 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['5.960']
+2026-11-04 18:36:22 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:36:22 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:36:22 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:36:22 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:36:22 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:36:22 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:36:22 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 5.960: BV-lead waves from one line source: k +22.65-0.041j /um (0.560 fwd) | k -10.60-0.036j /um (0.440 fwd) | k +10.61+0.053j /um (0.000) | k -22.63+0.055j /um (0.000)
+2026-11-04 18:37:24 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:37:24 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:37:24 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:37:24 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:37:24 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:37:25 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:37:25 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 5.960: output lead @ 5.9600 GHz, symmetric class: 3 poles (resid 3.6e-04), pure-launch resid 1.5e-15, cross-power -2.6e-04: k +34.94-0.012j (lam 180 nm, centre 0.00, edge 0.93, F 7.404e-01, sv2 1.1e-04); k +16.74-0.035j (lam 375 nm, centre 1.00, edge 0.01, F 5.001e-01, sv2 5.0e-03); k +14.98-0.006j (lam 420 nm, centre 0.94, edge 0.11, F 5.684e-01, sv2 1.3e-02)
+[ipbend:fan151] 5.960: output lead @ 5.9600 GHz, antisymmetric class: 2 poles (resid 4.4e-04), pure-launch resid 6.7e-16, cross-power -8.3e-06: k +19.24-0.014j (lam 327 nm, centre 0.04, edge 0.03, F 6.655e-01, sv2 5.4e-05); k +34.93-0.012j (lam 180 nm, centre 0.00, edge 0.93, F 7.402e-01, sv2 1.7e-04)
+[ipbend:fan151] channel 5.960: pure-BV launch (sources 260, 269; |c| 5.882/5.803) purity {'+22.65/um': 4.5164511887934045e-11, '-10.60/um': 0.9999999999548355}; P_inc 2.6857e-01; MSSW bulk mode = m1 (k +16.74/um)
+[ipswitch:fan151] 5.960: E-lead basis BV k -10.59-0.037j; e1 k -22.72-0.083j; EX k +22.67-0.041j; e3 k +10.64-0.191j (pencil resid 1.3e-03); straight reference: T_BV 0.8457, calorimetric T_E 0.8519, exchange share 1.1650073535367562e-08
+[ipfan:fan151] calibration 119s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 5.9600 GHz: T_N 0.2231 T_E 0.0232 T_S 0.2231 T_Nc 0.2824 T_Ec 0.0579 T_Sc 0.2824 R 0.2601 loss 0.1171 modes {N_S0: 0.024, N_MS: 0.223, N_S2: 0.007, N_A3: 0.020, N_A4: 0.008, S_S0: 0.024, S_MS: 0.223, S_S2: 0.007, S_A3: 0.020, S_A4: 0.008, E_BV: 0.023, E_EX: 0.036} | 200.9 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['5.980']
+2026-11-04 18:39:44 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:39:44 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:39:44 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:39:44 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:39:44 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:39:44 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:39:44 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 5.980: BV-lead waves from one line source: k +23.30-0.037j /um (0.564 fwd) | k -10.03-0.033j /um (0.436 fwd) | k +10.03+0.015j /um (0.000) | k -23.30+0.048j /um (0.000)
+2026-11-04 18:40:46 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:40:46 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:40:46 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:40:46 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:40:46 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:40:46 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:40:46 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 5.980: output lead @ 5.9800 GHz, symmetric class: 3 poles (resid 3.5e-04), pure-launch resid 4.9e-16, cross-power -6.7e-05: k +35.13-0.012j (lam 179 nm, centre 0.00, edge 0.93, F 7.409e-01, sv2 9.3e-05); k +17.07-0.035j (lam 368 nm, centre 1.00, edge 0.01, F 4.994e-01, sv2 4.2e-03); k +15.27-0.007j (lam 412 nm, centre 0.94, edge 0.11, F 5.732e-01, sv2 1.3e-02)
+[ipbend:fan151] 5.980: output lead @ 5.9800 GHz, antisymmetric class: 2 poles (resid 4.3e-04), pure-launch resid 4.9e-16, cross-power -7.5e-06: k +19.49-0.014j (lam 322 nm, centre 0.04, edge 0.03, F 6.653e-01, sv2 5.3e-05); k +35.13-0.012j (lam 179 nm, centre 0.00, edge 0.93, F 7.407e-01, sv2 1.6e-04)
+[ipbend:fan151] channel 5.980: pure-BV launch (sources 260, 269; |c| 6.406/6.386) purity {'+23.30/um': 5.016439941412247e-11, '-10.03/um': 0.9999999999498357}; P_inc 2.9589e-01; MSSW bulk mode = m1 (k +17.07/um)
+[ipswitch:fan151] 5.980: E-lead basis BV k -10.02-0.034j; e1 k -23.05+0.111j; EX k +23.31-0.038j; e3 k +10.15+0.313j (pencil resid 1.1e-03); straight reference: T_BV 0.8587, calorimetric T_E 0.8644, exchange share 8.906890924870449e-09
+[ipfan:fan151] calibration 119s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 5.9800 GHz: T_N 0.2121 T_E 0.0954 T_S 0.2121 T_Nc 0.2712 T_Ec 0.1292 T_Sc 0.2712 R 0.2058 loss 0.1227 modes {N_S0: 0.015, N_MS: 0.212, N_S2: 0.007, N_A3: 0.028, N_A4: 0.009, S_S0: 0.015, S_MS: 0.212, S_S2: 0.007, S_A3: 0.028, S_A4: 0.009, E_BV: 0.095, E_EX: 0.036} | 199.9 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.000']
+2026-11-04 18:43:04 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:43:04 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:43:04 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:43:04 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:43:04 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:43:04 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:43:04 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.000: BV-lead waves from one line source: k +23.89-0.035j /um (0.569 fwd) | k -9.51-0.030j /um (0.431 fwd) | k +9.50+0.015j /um (0.000) | k -23.92+0.020j /um (0.000)
+2026-11-04 18:44:07 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:44:07 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:44:07 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:44:07 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:44:07 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:44:07 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:44:07 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.000: output lead @ 6.0000 GHz, symmetric class: 3 poles (resid 3.4e-04), pure-launch resid 6.8e-16, cross-power -3.9e-05: k +35.32-0.012j (lam 178 nm, centre 0.00, edge 0.92, F 7.414e-01, sv2 7.7e-05); k +17.40-0.033j (lam 361 nm, centre 1.00, edge 0.01, F 4.995e-01, sv2 3.7e-03); k +15.55-0.007j (lam 404 nm, centre 0.94, edge 0.11, F 5.778e-01, sv2 1.2e-02)
+[ipbend:fan151] 6.000: output lead @ 6.0000 GHz, antisymmetric class: 2 poles (resid 4.3e-04), pure-launch resid 2.6e-16, cross-power +8.9e-05: k +19.74-0.014j (lam 318 nm, centre 0.04, edge 0.03, F 6.651e-01, sv2 5.2e-05); k +35.32-0.012j (lam 178 nm, centre 0.00, edge 0.93, F 7.412e-01, sv2 1.5e-04)
+[ipbend:fan151] channel 6.000: pure-BV launch (sources 260, 269; |c| 6.983/6.996) purity {'+23.89/um': 4.222372640305424e-11, '-9.51/um': 0.9999999999577762}; P_inc 3.2071e-01; MSSW bulk mode = m1 (k +17.40/um)
+[ipswitch:fan151] 6.000: E-lead basis BV k -9.50-0.032j; EX k +23.90-0.036j; e2 k -24.01+0.232j; e3 k +8.98+0.338j (pencil resid 1.0e-03); straight reference: T_BV 0.8689, calorimetric T_E 0.8742, exchange share 1.5954512066731004e-09
+[ipfan:fan151] calibration 120s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.0000 GHz: T_N 0.2150 T_E 0.2204 T_S 0.2150 T_Nc 0.2620 T_Ec 0.2441 T_Sc 0.2620 R 0.1070 loss 0.1249 modes {N_S0: 0.004, N_MS: 0.215, N_S2: 0.004, N_A3: 0.029, N_A4: 0.009, S_S0: 0.004, S_MS: 0.215, S_S2: 0.004, S_A3: 0.029, S_A4: 0.009, E_BV: 0.220, E_EX: 0.027} | 200.1 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.020']
+2026-11-04 18:46:24 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:46:24 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:46:24 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:46:24 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:46:24 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:46:24 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:46:24 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.020: BV-lead waves from one line source: k +24.44-0.033j /um (0.574 fwd) | k -9.03-0.028j /um (0.426 fwd) | k -24.31-0.044j /um (0.000) | k +9.09-0.076j /um (0.000)
+2026-11-04 18:47:27 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:47:27 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:47:27 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:47:27 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:47:27 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:47:28 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:47:28 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.020: output lead @ 6.0200 GHz, symmetric class: 3 poles (resid 3.2e-04), pure-launch resid 1.0e-15, cross-power -4.5e-05: k +35.51-0.012j (lam 177 nm, centre 0.00, edge 0.92, F 7.418e-01, sv2 6.5e-05); k +17.73-0.031j (lam 354 nm, centre 1.00, edge 0.01, F 5.002e-01, sv2 3.3e-03); k +15.83-0.008j (lam 397 nm, centre 0.94, edge 0.11, F 5.824e-01, sv2 9.9e-03)
+[ipbend:fan151] 6.020: output lead @ 6.0200 GHz, antisymmetric class: 2 poles (resid 4.2e-04), pure-launch resid 5.6e-16, cross-power +8.9e-05: k +19.99-0.014j (lam 314 nm, centre 0.04, edge 0.04, F 6.649e-01, sv2 5.1e-05); k +35.51-0.012j (lam 177 nm, centre 0.00, edge 0.92, F 7.417e-01, sv2 1.4e-04)
+[ipbend:fan151] channel 6.020: pure-BV launch (sources 260, 269; |c| 7.528/7.514) purity {'+24.44/um': 6.889758772143636e-11, '-9.03/um': 0.9999999999311024}; P_inc 3.4346e-01; MSSW bulk mode = m1 (k +17.73/um)
+[ipswitch:fan151] 6.020: E-lead basis BV k -9.02-0.030j; EX k +24.45-0.034j; e2 k -24.50-0.212j; e3 k +8.49+0.217j (pencil resid 9.8e-04); straight reference: T_BV 0.8770, calorimetric T_E 0.8820, exchange share 5.906245653558171e-09
+[ipfan:fan151] calibration 120s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.0200 GHz: T_N 0.2394 T_E 0.2946 T_S 0.2394 T_Nc 0.2694 T_Ec 0.3057 T_Sc 0.2694 R 0.0387 loss 0.1167 modes {N_S0: 0.001, N_MS: 0.239, N_S2: 0.002, N_A3: 0.020, N_A4: 0.006, S_S0: 0.001, S_MS: 0.239, S_S2: 0.002, S_A3: 0.020, S_A4: 0.006, E_BV: 0.295, E_EX: 0.015} | 192.0 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.040']
+2026-11-04 18:49:36 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:49:36 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:49:36 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:49:36 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:49:36 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:49:36 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:49:36 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.040: BV-lead waves from one line source: k +24.96-0.031j /um (0.577 fwd) | k -8.58-0.027j /um (0.423 fwd) | k +12.71-0.109j /um (0.000) | k -13.83-0.682j /um (0.000)
+2026-11-04 18:50:39 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:50:39 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:50:39 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:50:39 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:50:39 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:50:39 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:50:39 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.040: output lead @ 6.0400 GHz, symmetric class: 3 poles (resid 3.2e-04), pure-launch resid 9.3e-16, cross-power -5.9e-05: k +35.71-0.012j (lam 176 nm, centre 0.00, edge 0.92, F 7.423e-01, sv2 8.9e-05); k +18.06-0.030j (lam 348 nm, centre 1.00, edge 0.01, F 5.011e-01, sv2 3.3e-03); k +16.11-0.007j (lam 390 nm, centre 0.94, edge 0.11, F 5.870e-01, sv2 8.3e-03)
+[ipbend:fan151] 6.040: output lead @ 6.0400 GHz, antisymmetric class: 2 poles (resid 4.2e-04), pure-launch resid 3.0e-16, cross-power +9.0e-05: k +20.24-0.014j (lam 310 nm, centre 0.04, edge 0.04, F 6.648e-01, sv2 5.0e-05); k +35.70-0.012j (lam 176 nm, centre 0.00, edge 0.92, F 7.421e-01, sv2 1.3e-04)
+[ipbend:fan151] channel 6.040: pure-BV launch (sources 260, 269; |c| 8.006/7.978) purity {'+24.96/um': 6.665270836875671e-11, '-8.58/um': 0.9999999999333473}; P_inc 3.6432e-01; MSSW bulk mode = m1 (k +18.06/um)
+[ipswitch:fan151] 6.040: E-lead basis BV k -8.57-0.028j; EX k +24.97-0.032j; e2 k -23.85-0.312j; e3 k +8.11+0.286j (pencil resid 1.0e-03); straight reference: T_BV 0.8836, calorimetric T_E 0.8884, exchange share 7.035106061316747e-09
+[ipfan:fan151] calibration 119s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.0400 GHz: T_N 0.2653 T_E 0.3118 T_S 0.2653 T_Nc 0.2836 T_Ec 0.3149 T_Sc 0.2836 R 0.0094 loss 0.1084 modes {N_S0: 0.002, N_MS: 0.265, N_S2: 0.002, N_A3: 0.012, N_A4: 0.003, S_S0: 0.002, S_MS: 0.265, S_S2: 0.002, S_A3: 0.012, S_A4: 0.003, E_BV: 0.312, E_EX: 0.006} | 184.2 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.060']
+2026-11-04 18:52:40 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:52:40 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:52:40 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:52:41 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:52:41 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:52:41 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:52:41 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.060: BV-lead waves from one line source: k -8.16-0.026j /um (0.421 fwd) | k +25.46-0.029j /um (0.579 fwd) | k +24.21+2.022j /um (0.000) | k +7.52+0.142j /um (0.000)
+2026-11-04 18:53:43 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:53:43 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:53:43 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:53:43 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:53:43 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:53:43 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:53:43 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.060: output lead @ 6.0600 GHz, symmetric class: 3 poles (resid 3.2e-04), pure-launch resid 1.1e-15, cross-power -5.6e-05: k +35.90-0.012j (lam 175 nm, centre 0.00, edge 0.92, F 7.427e-01, sv2 1.1e-04); k +18.39-0.029j (lam 342 nm, centre 0.99, edge 0.01, F 5.019e-01, sv2 3.3e-03); k +16.39-0.007j (lam 383 nm, centre 0.94, edge 0.10, F 5.914e-01, sv2 7.3e-03)
+[ipbend:fan151] 6.060: output lead @ 6.0600 GHz, antisymmetric class: 2 poles (resid 4.2e-04), pure-launch resid 4.6e-16, cross-power +9.1e-05: k +20.49-0.014j (lam 307 nm, centre 0.04, edge 0.04, F 6.647e-01, sv2 4.9e-05); k +35.89-0.012j (lam 175 nm, centre 0.00, edge 0.92, F 7.426e-01, sv2 1.3e-04)
+[ipbend:fan151] channel 6.060: pure-BV launch (sources 260, 269; |c| 8.447/8.425) purity {'-8.16/um': 0.9999999998140128, '+25.46/um': 1.8598724302758039e-10}; P_inc 3.8374e-01; MSSW bulk mode = m1 (k +18.39/um)
+[ipswitch:fan151] 6.060: E-lead basis BV k -8.15-0.026j; EX k +25.46-0.030j; e2 k -15.28-0.146j; e3 k +7.25+0.308j (pencil resid 9.1e-04); straight reference: T_BV 0.8892, calorimetric T_E 0.8937, exchange share 4.751759450556866e-09
+[ipfan:fan151] calibration 120s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.0600 GHz: T_N 0.2822 T_E 0.3052 T_S 0.2822 T_Nc 0.2938 T_Ec 0.3057 T_Sc 0.2938 R 0.0044 loss 0.1023 modes {N_S0: 0.002, N_MS: 0.282, N_S2: 0.001, N_A3: 0.007, N_A4: 0.001, S_S0: 0.002, S_MS: 0.282, S_S2: 0.001, S_A3: 0.007, S_A4: 0.001, E_BV: 0.305, E_EX: 0.003} | 184.8 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.070']
+2026-11-04 18:55:46 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:55:46 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:55:46 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:55:46 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:55:46 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:55:46 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:55:46 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.070: BV-lead waves from one line source: k -7.95-0.025j /um (0.420 fwd) | k +25.69-0.028j /um (0.580 fwd) | k +24.18+2.008j /um (0.000) | k +7.27+0.349j /um (0.000)
+2026-11-04 18:56:49 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:56:49 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:56:49 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:56:49 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:56:49 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:56:49 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:56:49 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.070: output lead @ 6.0700 GHz, symmetric class: 3 poles (resid 3.2e-04), pure-launch resid 1.0e-15, cross-power -4.5e-05: k +35.99-0.012j (lam 175 nm, centre 0.00, edge 0.92, F 7.429e-01, sv2 1.1e-04); k +18.55-0.028j (lam 339 nm, centre 0.99, edge 0.01, F 5.022e-01, sv2 3.4e-03); k +16.53-0.006j (lam 380 nm, centre 0.94, edge 0.10, F 5.935e-01, sv2 7.1e-03)
+[ipbend:fan151] 6.070: output lead @ 6.0700 GHz, antisymmetric class: 2 poles (resid 4.2e-04), pure-launch resid 4.5e-16, cross-power +9.1e-05: k +20.61-0.014j (lam 305 nm, centre 0.04, edge 0.04, F 6.647e-01, sv2 4.8e-05); k +35.99-0.012j (lam 175 nm, centre 0.00, edge 0.92, F 7.428e-01, sv2 1.3e-04)
+[ipbend:fan151] channel 6.070: pure-BV launch (sources 260, 269; |c| 8.660/8.640) purity {'-7.95/um': 0.9999999998161049, '+25.69/um': 1.8389520175522843e-10}; P_inc 3.9288e-01; MSSW bulk mode = m1 (k +18.55/um)
+[ipswitch:fan151] 6.070: E-lead basis BV k -7.95-0.026j; EX k +25.70-0.030j; e2 k -23.26-0.131j; e3 k +5.89+0.232j (pencil resid 9.8e-04); straight reference: T_BV 0.8917, calorimetric T_E 0.8961, exchange share 2.0583867847170066e-08
+[ipfan:fan151] calibration 120s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.0700 GHz: T_N 0.2887 T_E 0.3011 T_S 0.2887 T_Nc 0.2980 T_Ec 0.3001 T_Sc 0.2980 R 0.0040 loss 0.0999 modes {N_S0: 0.002, N_MS: 0.289, N_S2: 0.001, N_A3: 0.006, N_A4: 0.001, S_S0: 0.002, S_MS: 0.289, S_S2: 0.001, S_A3: 0.006, S_A4: 0.001, E_BV: 0.301, E_EX: 0.002} | 184.1 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.080']
+2026-11-04 18:58:50 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:58:50 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:58:50 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:58:50 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:58:50 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:58:50 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:58:50 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.080: BV-lead waves from one line source: k -7.75-0.025j /um (0.419 fwd) | k +25.93-0.028j /um (0.581 fwd) | k +23.65+1.863j /um (0.000) | k +6.50+0.135j /um (0.000)
+2026-11-04 18:59:52 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 18:59:52 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 18:59:52 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 18:59:52 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 18:59:52 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 18:59:52 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 18:59:52 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.080: output lead @ 6.0800 GHz, symmetric class: 3 poles (resid 3.1e-04), pure-launch resid 8.9e-16, cross-power -2.7e-05: k +36.09-0.012j (lam 174 nm, centre 0.00, edge 0.92, F 7.431e-01, sv2 1.1e-04); k +18.71-0.028j (lam 336 nm, centre 0.99, edge 0.01, F 5.026e-01, sv2 3.4e-03); k +16.66-0.006j (lam 377 nm, centre 0.94, edge 0.10, F 5.956e-01, sv2 7.0e-03)
+[ipbend:fan151] 6.080: output lead @ 6.0800 GHz, antisymmetric class: 2 poles (resid 4.2e-04), pure-launch resid 5.1e-16, cross-power +9.1e-05: k +20.73-0.014j (lam 303 nm, centre 0.04, edge 0.04, F 6.646e-01, sv2 4.8e-05); k +36.08-0.012j (lam 174 nm, centre 0.00, edge 0.92, F 7.431e-01, sv2 1.3e-04)
+[ipbend:fan151] channel 6.080: pure-BV launch (sources 260, 269; |c| 8.868/8.847) purity {'-7.75/um': 0.9999999998176872, '+25.93/um': 1.8231287395454664e-10}; P_inc 4.0161e-01; MSSW bulk mode = m1 (k +18.71/um)
+[ipswitch:fan151] 6.080: E-lead basis BV k -7.75-0.025j; EX k +25.93-0.029j; e2 k -25.31-0.059j; e3 k +3.80-0.147j (pencil resid 9.7e-04); straight reference: T_BV 0.8939, calorimetric T_E 0.8983, exchange share 2.3277848712370762e-08
+[ipfan:fan151] calibration 119s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.0800 GHz: T_N 0.2948 T_E 0.2959 T_S 0.2948 T_Nc 0.3024 T_Ec 0.2955 T_Sc 0.3024 R 0.0017 loss 0.0980 modes {N_S0: 0.002, N_MS: 0.295, N_S2: 0.001, N_A3: 0.004, N_A4: 0.000, S_S0: 0.002, S_MS: 0.295, S_S2: 0.001, S_A3: 0.004, S_A4: 0.000, E_BV: 0.296, E_EX: 0.001} | 183.0 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.090']
+2026-11-04 19:01:53 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:01:53 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:01:53 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:01:53 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:01:53 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:01:53 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:01:53 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.090: BV-lead waves from one line source: k -7.56-0.024j /um (0.418 fwd) | k +26.15-0.027j /um (0.582 fwd) | k +22.60+1.532j /um (0.000) | k +4.86-0.155j /um (0.000)
+2026-11-04 19:02:56 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:02:56 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:02:56 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:02:56 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:02:56 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:02:56 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:02:56 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.090: output lead @ 6.0900 GHz, symmetric class: 3 poles (resid 3.1e-04), pure-launch resid 7.1e-16, cross-power -5.2e-06: k +36.18-0.012j (lam 174 nm, centre 0.00, edge 0.92, F 7.434e-01, sv2 1.0e-04); k +18.88-0.028j (lam 333 nm, centre 0.99, edge 0.01, F 5.029e-01, sv2 3.3e-03); k +16.80-0.006j (lam 374 nm, centre 0.94, edge 0.10, F 5.975e-01, sv2 7.1e-03)
+[ipbend:fan151] 6.090: output lead @ 6.0900 GHz, antisymmetric class: 2 poles (resid 4.2e-04), pure-launch resid 4.5e-16, cross-power +9.2e-05: k +20.86-0.014j (lam 301 nm, centre 0.04, edge 0.04, F 6.646e-01, sv2 4.7e-05); k +36.18-0.012j (lam 174 nm, centre 0.00, edge 0.92, F 7.433e-01, sv2 1.3e-04)
+[ipbend:fan151] channel 6.090: pure-BV launch (sources 260, 269; |c| 9.072/9.049) purity {'-7.56/um': 0.9999999997848064, '+26.15/um': 2.151936802505956e-10}; P_inc 4.1003e-01; MSSW bulk mode = m1 (k +18.88/um)
+[ipswitch:fan151] 6.090: E-lead basis EX k +26.16-0.028j; BV k -7.55-0.026j; e2 k -25.94-0.054j; e3 k -2.23-0.154j (pencil resid 6.1e-04); straight reference: T_BV 0.8960, calorimetric T_E 0.9003, exchange share 2.5864699701429215e-08
+[ipfan:fan151] calibration 119s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.0900 GHz: T_N 0.3005 T_E 0.2912 T_S 0.3005 T_Nc 0.3072 T_Ec 0.2919 T_Sc 0.3072 R -0.0028 loss 0.0966 modes {N_S0: 0.002, N_MS: 0.300, N_S2: 0.001, N_A3: 0.003, N_A4: 0.000, S_S0: 0.002, S_MS: 0.300, S_S2: 0.001, S_A3: 0.003, S_A4: 0.000, E_EX: 0.002, E_BV: 0.291} | 182.9 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.100']
+2026-11-04 19:04:56 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:04:56 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:04:56 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:04:56 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:04:56 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:04:56 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:04:56 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.100: BV-lead waves from one line source: k -7.37-0.024j /um (0.416 fwd) | k +26.38-0.026j /um (0.584 fwd) | k +24.30+1.722j /um (0.000) | k -21.00-0.625j /um (0.000)
+2026-11-04 19:05:58 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:05:58 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:05:58 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:05:58 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:05:58 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:05:59 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:05:59 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.100: output lead @ 6.1000 GHz, symmetric class: 3 poles (resid 3.0e-04), pure-launch resid 1.7e-15, cross-power +1.9e-05: k +36.28-0.012j (lam 173 nm, centre 0.00, edge 0.92, F 7.436e-01, sv2 9.0e-05); k +19.04-0.029j (lam 330 nm, centre 0.99, edge 0.01, F 5.032e-01, sv2 3.3e-03); k +16.93-0.006j (lam 371 nm, centre 0.94, edge 0.10, F 5.994e-01, sv2 7.2e-03)
+[ipbend:fan151] 6.100: output lead @ 6.1000 GHz, antisymmetric class: 2 poles (resid 4.2e-04), pure-launch resid 6.8e-16, cross-power +9.2e-05: k +20.98-0.014j (lam 299 nm, centre 0.04, edge 0.04, F 6.646e-01, sv2 4.6e-05); k +36.27-0.012j (lam 173 nm, centre 0.00, edge 0.92, F 7.435e-01, sv2 1.3e-04)
+[ipbend:fan151] channel 6.100: pure-BV launch (sources 260, 269; |c| 9.279/9.253) purity {'+26.38/um': 2.461766044952729e-10, '-7.37/um': 0.9999999997538234}; P_inc 4.1883e-01; MSSW bulk mode = m1 (k +19.04/um)
+[ipswitch:fan151] 6.100: E-lead basis EX k +26.38-0.028j; e1 k -26.38+0.038j; BV k -7.37-0.027j (pencil resid 1.5e-04); straight reference: T_BV 0.8980, calorimetric T_E 0.9022, exchange share 5.994101208084631e-08
+[ipfan:fan151] calibration 119s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.1000 GHz: T_N 0.3054 T_E 0.2880 T_S 0.3054 T_Nc 0.3122 T_Ec 0.2886 T_Sc 0.3122 R -0.0086 loss 0.0957 modes {N_S0: 0.002, N_MS: 0.305, N_S2: 0.001, N_A3: 0.002, N_A4: 0.001, S_S0: 0.002, S_MS: 0.305, S_S2: 0.001, S_A3: 0.002, S_A4: 0.001, E_EX: 0.002, E_BV: 0.288} | 182.3 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.110']
+2026-11-04 19:07:59 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:07:59 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:07:59 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:07:59 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:07:59 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:07:59 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:07:59 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.110: BV-lead waves from one line source: k -7.19-0.023j /um (0.415 fwd) | k +26.59-0.026j /um (0.585 fwd) | k +24.82+2.085j /um (0.000) | k -19.88-0.718j /um (0.000)
+2026-11-04 19:09:03 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:09:03 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:09:03 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:09:03 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:09:03 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:09:03 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:09:03 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.110: output lead @ 6.1100 GHz, symmetric class: 3 poles (resid 2.9e-04), pure-launch resid 8.5e-16, cross-power +4.4e-05: k +36.37-0.012j (lam 173 nm, centre 0.00, edge 0.92, F 7.438e-01, sv2 7.8e-05); k +19.20-0.029j (lam 327 nm, centre 0.99, edge 0.01, F 5.036e-01, sv2 3.2e-03); k +17.07-0.006j (lam 368 nm, centre 0.94, edge 0.10, F 6.012e-01, sv2 7.4e-03)
+[ipbend:fan151] 6.110: output lead @ 6.1100 GHz, antisymmetric class: 2 poles (resid 4.2e-04), pure-launch resid 4.5e-16, cross-power +9.2e-05: k +21.10-0.014j (lam 298 nm, centre 0.04, edge 0.04, F 6.646e-01, sv2 4.6e-05); k +36.37-0.012j (lam 173 nm, centre 0.00, edge 0.92, F 7.437e-01, sv2 1.3e-04)
+[ipbend:fan151] channel 6.110: pure-BV launch (sources 260, 269; |c| 9.469/9.441) purity {'-7.19/um': 0.9999999996971605, '+26.59/um': 3.0283948580466066e-10}; P_inc 4.2624e-01; MSSW bulk mode = m1 (k +19.20/um)
+[ipswitch:fan151] 6.110: E-lead basis BV k -7.18-0.024j; EX k +26.60-0.027j; e2 k -26.41-0.151j (pencil resid 8.7e-04); straight reference: T_BV 0.8998, calorimetric T_E 0.9039, exchange share 1.823694718239069e-08
+[ipfan:fan151] calibration 122s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.1100 GHz: T_N 0.3089 T_E 0.2820 T_S 0.3089 T_Nc 0.3171 T_Ec 0.2842 T_Sc 0.3171 R -0.0137 loss 0.0953 modes {N_S0: 0.003, N_MS: 0.309, N_S2: 0.001, N_A3: 0.002, N_A4: 0.002, S_S0: 0.003, S_MS: 0.309, S_S2: 0.001, S_A3: 0.002, S_A4: 0.002, E_BV: 0.282, E_EX: 0.004} | 185.6 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.120']
+2026-11-04 19:11:04 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:11:04 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:11:04 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:11:04 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:11:04 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:11:05 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:11:05 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.120: BV-lead waves from one line source: k -7.00-0.023j /um (0.414 fwd) | k +26.81-0.025j /um (0.586 fwd) | k +25.04+2.166j /um (0.000) | k -15.59-0.290j /um (0.000)
+2026-11-04 19:12:09 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:12:09 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:12:09 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:12:09 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:12:09 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:12:09 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:12:09 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.120: output lead @ 6.1200 GHz, symmetric class: 3 poles (resid 2.9e-04), pure-launch resid 5.5e-16, cross-power +6.6e-05: k +36.46-0.012j (lam 172 nm, centre 0.00, edge 0.92, F 7.440e-01, sv2 6.7e-05); k +19.36-0.029j (lam 325 nm, centre 0.99, edge 0.01, F 5.040e-01, sv2 3.1e-03); k +17.20-0.006j (lam 365 nm, centre 0.94, edge 0.10, F 6.029e-01, sv2 7.5e-03)
+[ipbend:fan151] 6.120: output lead @ 6.1200 GHz, antisymmetric class: 2 poles (resid 4.2e-04), pure-launch resid 2.4e-16, cross-power +9.2e-05: k +21.23-0.014j (lam 296 nm, centre 0.04, edge 0.04, F 6.646e-01, sv2 4.5e-05); k +36.46-0.012j (lam 172 nm, centre 0.00, edge 0.92, F 7.439e-01, sv2 1.3e-04)
+[ipbend:fan151] channel 6.120: pure-BV launch (sources 260, 269; |c| 9.660/9.630) purity {'-7.00/um': 0.999999999744606, '+26.81/um': 2.553939737055276e-10}; P_inc 4.3385e-01; MSSW bulk mode = m1 (k +19.36/um)
+[ipswitch:fan151] 6.120: E-lead basis BV k -7.00-0.023j; EX k +26.82-0.027j; e2 k -26.46-0.183j; e3 k +5.59+0.553j (pencil resid 7.8e-04); straight reference: T_BV 0.9015, calorimetric T_E 0.9055, exchange share 2.3841277227778198e-08
+[ipfan:fan151] calibration 122s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.1200 GHz: T_N 0.3095 T_E 0.2726 T_S 0.3095 T_Nc 0.3209 T_Ec 0.2767 T_Sc 0.3209 R -0.0137 loss 0.0952 modes {N_S0: 0.004, N_MS: 0.310, N_S2: 0.002, N_A3: 0.003, N_A4: 0.003, S_S0: 0.004, S_MS: 0.310, S_S2: 0.002, S_A3: 0.003, S_A4: 0.003, E_BV: 0.273, E_EX: 0.006} | 185.5 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.130']
+2026-11-04 19:14:10 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:14:10 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:14:10 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:14:10 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:14:10 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:14:10 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:14:10 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.130: BV-lead waves from one line source: k -6.83-0.022j /um (0.414 fwd) | k +27.02-0.025j /um (0.586 fwd) | k +21.97+1.900j /um (0.000) | k +6.04+0.038j /um (0.000)
+2026-11-04 19:15:14 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:15:14 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:15:14 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:15:14 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:15:14 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:15:14 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:15:14 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.130: output lead @ 6.1300 GHz, symmetric class: 3 poles (resid 2.8e-04), pure-launch resid 1.3e-15, cross-power +8.5e-05: k +36.56-0.012j (lam 172 nm, centre 0.00, edge 0.92, F 7.442e-01, sv2 5.9e-05); k +19.52-0.029j (lam 322 nm, centre 0.98, edge 0.01, F 5.045e-01, sv2 3.0e-03); k +17.34-0.006j (lam 362 nm, centre 0.94, edge 0.10, F 6.045e-01, sv2 7.5e-03)
+[ipbend:fan151] 6.130: output lead @ 6.1300 GHz, antisymmetric class: 2 poles (resid 4.3e-04), pure-launch resid 3.7e-16, cross-power +9.3e-05: k +21.35-0.014j (lam 294 nm, centre 0.04, edge 0.04, F 6.646e-01, sv2 4.4e-05); k +36.56-0.012j (lam 172 nm, centre 0.00, edge 0.92, F 7.441e-01, sv2 1.3e-04)
+[ipbend:fan151] channel 6.130: pure-BV launch (sources 260, 269; |c| 9.844/9.813) purity {'-6.83/um': 0.9999999997625951, '+27.02/um': 2.374048471756866e-10}; P_inc 4.4119e-01; MSSW bulk mode = m1 (k +19.52/um)
+[ipswitch:fan151] 6.130: E-lead basis BV k -6.82-0.023j; EX k +27.03-0.026j; e2 k -26.54-0.136j; e3 k +6.04+0.089j (pencil resid 7.1e-04); straight reference: T_BV 0.9030, calorimetric T_E 0.9070, exchange share 1.9456723073763597e-08
+[ipfan:fan151] calibration 120s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.1300 GHz: T_N 0.3058 T_E 0.2578 T_S 0.3058 T_Nc 0.3218 T_Ec 0.2646 T_Sc 0.3218 R -0.0034 loss 0.0951 modes {N_S0: 0.004, N_MS: 0.306, N_S2: 0.003, N_A3: 0.004, N_A4: 0.005, S_S0: 0.004, S_MS: 0.306, S_S2: 0.003, S_A3: 0.004, S_A4: 0.005, E_BV: 0.258, E_EX: 0.008} | 184.7 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.140']
+2026-11-04 19:17:15 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:17:15 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:17:15 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:17:15 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:17:15 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:17:15 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:17:15 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.140: BV-lead waves from one line source: k -6.65-0.022j /um (0.414 fwd) | k +27.23-0.025j /um (0.586 fwd) | k +22.09+1.937j /um (0.000) | k +6.40-0.158j /um (0.000)
+2026-11-04 19:18:19 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:18:19 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:18:19 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:18:19 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:18:19 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:18:19 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:18:19 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.140: output lead @ 6.1400 GHz, symmetric class: 3 poles (resid 2.8e-04), pure-launch resid 1.6e-15, cross-power +1.0e-04: k +36.65-0.012j (lam 171 nm, centre 0.00, edge 0.92, F 7.444e-01, sv2 5.5e-05); k +19.68-0.029j (lam 319 nm, centre 0.98, edge 0.01, F 5.051e-01, sv2 2.9e-03); k +17.47-0.007j (lam 360 nm, centre 0.94, edge 0.10, F 6.061e-01, sv2 7.5e-03)
+[ipbend:fan151] 6.140: output lead @ 6.1400 GHz, antisymmetric class: 2 poles (resid 4.3e-04), pure-launch resid 1.5e-16, cross-power +9.3e-05: k +21.47-0.014j (lam 293 nm, centre 0.04, edge 0.04, F 6.646e-01, sv2 4.3e-05); k +36.65-0.012j (lam 171 nm, centre 0.00, edge 0.92, F 7.443e-01, sv2 1.3e-04)
+[ipbend:fan151] channel 6.140: pure-BV launch (sources 260, 269; |c| 10.018/9.987) purity {'-6.65/um': 0.999999999718138, '+27.23/um': 2.8186201213492e-10}; P_inc 4.4817e-01; MSSW bulk mode = m1 (k +19.68/um)
+[ipswitch:fan151] 6.140: E-lead basis BV k -6.64-0.023j; EX k +27.24-0.026j; e2 k +6.19-0.139j; e3 k -26.63-0.053j (pencil resid 7.0e-04); straight reference: T_BV 0.9045, calorimetric T_E 0.9084, exchange share 2.1013796994972006e-08
+[ipfan:fan151] calibration 121s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.1400 GHz: T_N 0.2964 T_E 0.2371 T_S 0.2964 T_Nc 0.3182 T_Ec 0.2473 T_Sc 0.3182 R 0.0217 loss 0.0946 modes {N_S0: 0.005, N_MS: 0.296, N_S2: 0.004, N_A3: 0.007, N_A4: 0.007, S_S0: 0.005, S_MS: 0.296, S_S2: 0.004, S_A3: 0.007, S_A4: 0.007, E_BV: 0.237, E_EX: 0.011} | 185.6 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.160']
+2026-11-04 19:20:21 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:20:21 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:20:21 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:20:21 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:20:21 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:20:21 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:20:21 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.160: BV-lead waves from one line source: k +27.63-0.024j /um (0.586 fwd) | k -6.31-0.022j /um (0.414 fwd) | k +6.14+0.186j /um (0.000) | k +13.94+0.099j /um (0.000)
+2026-11-04 19:21:24 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:21:24 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:21:24 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:21:24 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:21:24 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:21:24 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:21:24 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.160: output lead @ 6.1600 GHz, symmetric class: 3 poles (resid 2.7e-04), pure-launch resid 8.5e-16, cross-power +1.2e-04: k +36.84-0.012j (lam 171 nm, centre 0.00, edge 0.92, F 7.448e-01, sv2 4.8e-05); k +20.00-0.029j (lam 314 nm, centre 0.98, edge 0.01, F 5.064e-01, sv2 2.8e-03); k +17.73-0.007j (lam 354 nm, centre 0.94, edge 0.10, F 6.092e-01, sv2 7.3e-03)
+[ipbend:fan151] 6.160: output lead @ 6.1600 GHz, antisymmetric class: 2 poles (resid 4.6e-04), pure-launch resid 2.3e-16, cross-power +9.4e-05: k +21.71-0.014j (lam 289 nm, centre 0.04, edge 0.04, F 6.647e-01, sv2 4.5e-05); k +36.84-0.012j (lam 171 nm, centre 0.00, edge 0.92, F 7.448e-01, sv2 1.3e-04)
+[ipbend:fan151] channel 6.160: pure-BV launch (sources 260, 269; |c| 10.333/10.303) purity {'+27.63/um': 2.658283088325868e-10, '-6.31/um': 0.9999999997341716}; P_inc 4.6138e-01; MSSW bulk mode = m1 (k +20.00/um)
+[ipswitch:fan151] 6.160: E-lead basis BV k -6.30-0.022j; EX k +27.64-0.025j; e2 k +6.27-0.154j; e3 k -26.92+0.110j (pencil resid 7.9e-04); straight reference: T_BV 0.9071, calorimetric T_E 0.9109, exchange share 1.3727484514102635e-08
+[ipfan:fan151] calibration 120s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.1600 GHz: T_N 0.2601 T_E 0.1916 T_S 0.2601 T_Nc 0.2920 T_Ec 0.2086 T_Sc 0.2920 R 0.1166 loss 0.0908 modes {N_S0: 0.004, N_MS: 0.260, N_S2: 0.005, N_A3: 0.011, N_A4: 0.011, S_S0: 0.004, S_MS: 0.260, S_S2: 0.005, S_A3: 0.011, S_A4: 0.011, E_BV: 0.192, E_EX: 0.018} | 185.4 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.180']
+2026-11-04 19:23:26 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:23:26 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:23:26 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:23:26 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:23:26 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:23:27 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:23:27 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.180: BV-lead waves from one line source: k +28.02-0.024j /um (0.585 fwd) | k -5.98-0.021j /um (0.415 fwd) | k +5.95-0.018j /um (0.000) | k +2.45-1.544j /um (0.000)
+2026-11-04 19:24:29 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:24:29 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:24:29 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:24:29 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:24:29 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:24:29 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:24:29 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.180: output lead @ 6.1800 GHz, symmetric class: 3 poles (resid 2.6e-04), pure-launch resid 1.3e-15, cross-power +1.3e-04: k +37.03-0.012j (lam 170 nm, centre 0.00, edge 0.92, F 7.452e-01, sv2 3.6e-05); k +20.32-0.029j (lam 309 nm, centre 0.98, edge 0.01, F 5.080e-01, sv2 2.6e-03); k +18.00-0.007j (lam 349 nm, centre 0.94, edge 0.10, F 6.122e-01, sv2 6.8e-03)
+[ipbend:fan151] 6.180: output lead @ 6.1800 GHz, antisymmetric class: 2 poles (resid 8.1e-04), pure-launch resid 4.8e-16, cross-power +9.5e-05: k +21.96-0.014j (lam 286 nm, centre 0.04, edge 0.04, F 6.647e-01, sv2 1.3e-04); k +37.02-0.012j (lam 170 nm, centre 0.00, edge 0.92, F 7.452e-01, sv2 1.4e-04)
+[ipbend:fan151] channel 6.180: pure-BV launch (sources 260, 269; |c| 10.607/10.578) purity {'+28.02/um': 1.8254463632532733e-10, '-5.98/um': 0.9999999998174554}; P_inc 4.7373e-01; MSSW bulk mode = m1 (k +20.32/um)
+[ipswitch:fan151] 6.180: E-lead basis BV k -5.97-0.021j; EX k +28.03-0.025j; e2 k +6.00+0.015j; e3 k -27.48+0.110j (pencil resid 8.2e-04); straight reference: T_BV 0.9094, calorimetric T_E 0.9131, exchange share 8.503504952715314e-09
+[ipfan:fan151] calibration 120s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.1800 GHz: T_N 0.2130 T_E 0.1595 T_S 0.2130 T_Nc 0.2485 T_Ec 0.1805 T_Sc 0.2485 R 0.2398 loss 0.0828 modes {N_S0: 0.003, N_MS: 0.213, N_S2: 0.005, N_A3: 0.014, N_A4: 0.013, S_S0: 0.003, S_MS: 0.213, S_S2: 0.005, S_A3: 0.014, S_A4: 0.013, E_BV: 0.159, E_EX: 0.021} | 195.2 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.200']
+2026-11-04 19:26:42 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:26:42 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:26:42 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:26:42 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:26:42 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:26:42 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:26:42 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.200: BV-lead waves from one line source: k +28.40-0.023j /um (0.584 fwd) | k -5.65-0.020j /um (0.416 fwd) | k +1.17-1.776j /um (0.000) | k +5.70-0.012j /um (0.000)
+2026-11-04 19:27:45 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:27:45 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:27:45 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:27:45 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:27:45 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:27:45 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:27:45 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.200: output lead @ 6.2000 GHz, symmetric class: 3 poles (resid 2.5e-04), pure-launch resid 1.1e-15, cross-power +1.3e-04: k +37.21-0.012j (lam 169 nm, centre 0.00, edge 0.92, F 7.456e-01, sv2 2.9e-05); k +20.64-0.028j (lam 304 nm, centre 0.98, edge 0.01, F 5.098e-01, sv2 2.5e-03); k +18.26-0.007j (lam 344 nm, centre 0.94, edge 0.10, F 6.150e-01, sv2 6.3e-03)
+[ipbend:fan151] 6.200: output lead @ 6.2000 GHz, antisymmetric class: 3 poles (resid 4.2e-04), pure-launch resid 2.6e-16, cross-power +9.7e-05: k +22.20-0.014j (lam 283 nm, centre 0.04, edge 0.04, F 6.647e-01, sv2 3.8e-05); k +37.21-0.012j (lam 169 nm, centre 0.00, edge 0.92, F 7.455e-01, sv2 1.1e-04)
+[ipbend:fan151] channel 6.200: pure-BV launch (sources 260, 269; |c| 10.867/10.839) purity {'+28.40/um': 4.864077108348867e-11, '-5.65/um': 0.9999999999513591}; P_inc 4.8516e-01; MSSW bulk mode = m1 (k +20.64/um)
+[ipswitch:fan151] 6.200: E-lead basis BV k -5.65-0.021j; EX k +28.41-0.024j; e2 k +5.65+0.048j; e3 k -28.12+0.057j (pencil resid 6.7e-04); straight reference: T_BV 0.9114, calorimetric T_E 0.9150, exchange share 3.11287078306367e-09
+[ipfan:fan151] calibration 121s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.2000 GHz: T_N 0.1748 T_E 0.1364 T_S 0.1748 T_Nc 0.2092 T_Ec 0.1579 T_Sc 0.2092 R 0.3503 loss 0.0734 modes {N_S0: 0.003, N_MS: 0.175, N_S2: 0.004, N_A3: 0.015, N_A4: 0.012, S_S0: 0.003, S_MS: 0.175, S_S2: 0.004, S_A3: 0.015, S_A4: 0.012, E_BV: 0.136, E_EX: 0.022} | 197.0 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.220']
+2026-11-04 19:29:59 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:29:59 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:29:59 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:29:59 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:29:59 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:30:00 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:30:00 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.220: BV-lead waves from one line source: k +28.78-0.023j /um (0.586 fwd) | k -5.34-0.020j /um (0.414 fwd) | k +5.35+0.022j /um (0.000) | k +0.08-1.952j /um (0.000)
+2026-11-04 19:31:03 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:31:03 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:31:03 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:31:03 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:31:03 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:31:03 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:31:03 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.220: output lead @ 6.2200 GHz, symmetric class: 3 poles (resid 2.5e-04), pure-launch resid 1.2e-15, cross-power +1.4e-04: k +37.40-0.012j (lam 168 nm, centre 0.00, edge 0.92, F 7.460e-01, sv2 2.9e-05); k +20.95-0.028j (lam 300 nm, centre 0.98, edge 0.01, F 5.117e-01, sv2 2.4e-03); k +18.51-0.007j (lam 339 nm, centre 0.94, edge 0.10, F 6.178e-01, sv2 5.9e-03)
+[ipbend:fan151] 6.220: output lead @ 6.2200 GHz, antisymmetric class: 3 poles (resid 5.4e-04), pure-launch resid 4.2e-16, cross-power +1.3e-04: k +22.44-0.014j (lam 280 nm, centre 0.04, edge 0.04, F 6.648e-01, sv2 3.9e-05); k +37.39-0.012j (lam 168 nm, centre 0.00, edge 0.92, F 7.462e-01, sv2 1.1e-04)
+[ipbend:fan151] channel 6.220: pure-BV launch (sources 260, 269; |c| 11.158/11.132) purity {'+28.78/um': 2.0525141439535265e-11, '-5.34/um': 0.9999999999794749}; P_inc 4.9539e-01; MSSW bulk mode = m1 (k +20.95/um)
+[ipswitch:fan151] 6.220: E-lead basis BV k -5.34-0.021j; EX k +28.78-0.023j; e2 k +5.30+0.046j; e3 k -28.61+0.049j (pencil resid 4.7e-04); straight reference: T_BV 0.9131, calorimetric T_E 0.9167, exchange share 2.3018546411195106e-09
+[ipfan:fan151] calibration 122s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.2200 GHz: T_N 0.1511 T_E 0.1275 T_S 0.1511 T_Nc 0.1836 T_Ec 0.1471 T_Sc 0.1836 R 0.4194 loss 0.0663 modes {N_S0: 0.002, N_MS: 0.151, N_S2: 0.004, N_A3: 0.016, N_A4: 0.011, S_S0: 0.002, S_MS: 0.151, S_S2: 0.004, S_A3: 0.016, S_A4: 0.011, E_BV: 0.128, E_EX: 0.020} | 208.2 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.240']
+2026-11-04 19:33:28 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:33:28 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:33:28 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:33:28 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:33:28 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:33:28 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:33:28 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.240: BV-lead waves from one line source: k +29.14-0.022j /um (0.590 fwd) | k -5.03-0.019j /um (0.410 fwd) | k +5.03+0.013j /um (0.000) | k -0.20-1.718j /um (0.000)
+2026-11-04 19:34:31 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:34:31 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:34:31 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:34:31 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:34:31 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:34:31 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:34:31 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.240: output lead @ 6.2400 GHz, symmetric class: 3 poles (resid 2.5e-04), pure-launch resid 5.7e-16, cross-power +1.4e-04: k +37.58-0.012j (lam 167 nm, centre 0.00, edge 0.92, F 7.463e-01, sv2 3.7e-05); k +21.26-0.027j (lam 295 nm, centre 0.98, edge 0.01, F 5.136e-01, sv2 2.3e-03); k +18.77-0.008j (lam 335 nm, centre 0.94, edge 0.10, F 6.204e-01, sv2 5.6e-03)
+[ipbend:fan151] 6.240: output lead @ 6.2400 GHz, antisymmetric class: 4 poles (resid 2.9e-04), pure-launch resid 2.7e-15, cross-power +9.1e-05: k -1.76+0.035j (lam 3561 nm, centre 0.14, edge 0.18, sv2 6.1e-05); k +1.81-0.211j (lam 3470 nm, centre 0.14, edge 0.18, F 5.381e-02, sv2 3.0e-05); k +37.58-0.012j (lam 167 nm, centre 0.00, edge 0.92, F 7.460e-01, sv2 7.0e-04); k +22.68-0.015j (lam 277 nm, centre 0.04, edge 0.04, F 6.645e-01, sv2 1.0e-03)
+[ipbend:fan151] channel 6.240: pure-BV launch (sources 260, 269; |c| 11.504/11.480) purity {'+29.14/um': 3.074849671104681e-11, '-5.03/um': 0.9999999999692515}; P_inc 5.0426e-01; MSSW bulk mode = m1 (k +21.26/um)
+[ipswitch:fan151] 6.240: E-lead basis BV k -5.03-0.021j; EX k +29.14-0.023j; e2 k +4.99-0.007j; e3 k -28.99+0.088j (pencil resid 3.7e-04); straight reference: T_BV 0.9144, calorimetric T_E 0.9179, exchange share 2.6214061871741886e-09
+[ipfan:fan151] calibration 124s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.2400 GHz: T_N 0.1382 T_E 0.1170 T_S 0.1382 T_Nc 0.1696 T_Ec 0.1331 T_Sc 0.1696 R 0.4671 loss 0.0606 modes {N_S0: 0.002, N_MS: 0.138, N_S2: 0.003, N_A4: 0.001, N_A5: 0.009, N_A6: 0.016, S_S0: 0.002, S_MS: 0.138, S_S2: 0.003, S_A4: 0.001, S_A5: 0.009, S_A6: 0.016, E_BV: 0.117, E_EX: 0.016} | 247.4 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.260']
+2026-11-04 19:37:35 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:37:35 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:37:35 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:37:35 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:37:36 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:37:36 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:37:36 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.260: BV-lead waves from one line source: k +29.49-0.022j /um (0.592 fwd) | k -4.73-0.019j /um (0.408 fwd) | k +4.75+0.020j /um (0.000) | k -0.07-1.764j /um (0.000)
+2026-11-04 19:38:40 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:38:40 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:38:40 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:38:40 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:38:40 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:38:40 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:38:40 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.260: output lead @ 6.2600 GHz, symmetric class: 3 poles (resid 2.5e-04), pure-launch resid 7.9e-16, cross-power +1.4e-04: k +37.76-0.012j (lam 166 nm, centre 0.00, edge 0.92, F 7.467e-01, sv2 4.1e-05); k +21.57-0.027j (lam 291 nm, centre 0.98, edge 0.01, F 5.156e-01, sv2 2.2e-03); k +19.02-0.008j (lam 330 nm, centre 0.94, edge 0.10, F 6.228e-01, sv2 5.3e-03)
+[ipbend:fan151] 6.260: output lead @ 6.2600 GHz, antisymmetric class: 4 poles (resid 5.4e-04), pure-launch resid 5.1e-16, cross-power +7.5e-05: k -3.52+0.089j (lam 1783 nm, centre 0.14, edge 0.18, sv2 1.2e-04); k +3.50-0.080j (lam 1796 nm, centre 0.14, edge 0.18, F 1.132e-01, sv2 4.3e-05); k +37.76-0.012j (lam 166 nm, centre 0.00, edge 0.92, F 7.465e-01, sv2 4.0e-04); k +22.92-0.015j (lam 274 nm, centre 0.04, edge 0.04, F 6.646e-01, sv2 6.5e-04)
+[ipbend:fan151] channel 6.260: pure-BV launch (sources 260, 269; |c| 11.851/11.829) purity {'+29.49/um': 4.081249603242401e-11, '-4.73/um': 0.9999999999591875}; P_inc 5.1173e-01; MSSW bulk mode = m1 (k +21.57/um)
+[ipswitch:fan151] 6.260: E-lead basis BV k -4.73-0.020j; EX k +29.50-0.022j; e2 k +4.73-0.010j; e3 k -29.37+0.135j (pencil resid 4.1e-04); straight reference: T_BV 0.9158, calorimetric T_E 0.9191, exchange share 4.130013863781017e-09
+[ipfan:fan151] calibration 124s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.2600 GHz: T_N 0.1245 T_E 0.1013 T_S 0.1245 T_Nc 0.1557 T_Ec 0.1135 T_Sc 0.1557 R 0.5205 loss 0.0546 modes {N_S0: 0.002, N_MS: 0.125, N_S2: 0.003, N_A4: 0.001, N_A5: 0.008, N_A6: 0.018, S_S0: 0.002, S_MS: 0.125, S_S2: 0.003, S_A4: 0.001, S_A5: 0.008, S_A6: 0.018, E_BV: 0.101, E_EX: 0.012} | 269.8 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.280']
+2026-11-04 19:42:06 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:42:06 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:42:06 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:42:06 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:42:06 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:42:06 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:42:06 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.280: BV-lead waves from one line source: k +29.83-0.022j /um (0.585 fwd) | k -4.44-0.019j /um (0.415 fwd) | k +4.43+0.035j /um (0.000) | k -0.06-1.940j /um (0.000)
+2026-11-04 19:43:10 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:43:10 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:43:10 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:43:10 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:43:10 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:43:10 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:43:10 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.280: output lead @ 6.2800 GHz, symmetric class: 3 poles (resid 2.5e-04), pure-launch resid 1.8e-15, cross-power +1.3e-04: k +37.95-0.012j (lam 166 nm, centre 0.00, edge 0.92, F 7.470e-01, sv2 3.7e-05); k +21.88-0.027j (lam 287 nm, centre 0.98, edge 0.01, F 5.177e-01, sv2 2.1e-03); k +19.28-0.008j (lam 326 nm, centre 0.94, edge 0.10, F 6.251e-01, sv2 5.1e-03)
+[ipbend:fan151] 6.280: output lead @ 6.2800 GHz, antisymmetric class: 4 poles (resid 5.0e-04), pure-launch resid 1.5e-15, cross-power +6.4e-05: k +37.94-0.012j (lam 166 nm, centre 0.00, edge 0.92, F 7.468e-01, sv2 1.6e-04); k +23.16-0.015j (lam 271 nm, centre 0.04, edge 0.04, F 6.648e-01, sv2 3.7e-04); k +4.60-0.062j (lam 1366 nm, centre 0.14, edge 0.18, F 1.512e-01, sv2 6.6e-05); k -4.59+0.031j (lam 1369 nm, centre 0.14, edge 0.18, sv2 1.8e-04)
+[ipbend:fan151] channel 6.280: pure-BV launch (sources 260, 269; |c| 12.054/12.034) purity {'+29.83/um': 3.0312650128781185e-11, '-4.44/um': 0.9999999999696874}; P_inc 5.1811e-01; MSSW bulk mode = m1 (k +21.88/um)
+[ipswitch:fan151] 6.280: E-lead basis BV k -4.43-0.019j; EX k +29.84-0.022j; e2 k +4.42-0.009j; e3 k -29.44+0.132j (pencil resid 5.4e-04); straight reference: T_BV 0.9167, calorimetric T_E 0.9201, exchange share 5.4696022552018635e-09
+[ipfan:fan151] calibration 125s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.2800 GHz: T_N 0.1151 T_E 0.1000 T_S 0.1151 T_Nc 0.1486 T_Ec 0.1080 T_Sc 0.1486 R 0.5425 loss 0.0523 modes {N_S0: 0.002, N_MS: 0.115, N_S2: 0.003, N_A3: 0.007, N_A4: 0.019, N_A5: 0.003, S_S0: 0.002, S_MS: 0.115, S_S2: 0.003, S_A3: 0.007, S_A4: 0.019, S_A5: 0.003, E_BV: 0.100, E_EX: 0.008} | 259.0 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.300']
+2026-11-04 19:46:25 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:46:25 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:46:25 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:46:25 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:46:25 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:46:25 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:46:25 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.300: BV-lead waves from one line source: k +30.17-0.021j /um (0.570 fwd) | k -4.15-0.019j /um (0.430 fwd) | k +4.14+0.014j /um (0.000) | k -0.17-1.890j /um (0.000)
+2026-11-04 19:47:31 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:47:31 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:47:31 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:47:31 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:47:32 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:47:32 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:47:32 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.300: output lead @ 6.3000 GHz, symmetric class: 3 poles (resid 2.5e-04), pure-launch resid 9.3e-16, cross-power +1.1e-04: k +38.13-0.012j (lam 165 nm, centre 0.00, edge 0.92, F 7.473e-01, sv2 3.3e-05); k +22.18-0.026j (lam 283 nm, centre 0.98, edge 0.01, F 5.198e-01, sv2 2.0e-03); k +19.53-0.008j (lam 322 nm, centre 0.94, edge 0.10, F 6.272e-01, sv2 4.8e-03)
+[ipbend:fan151] 6.300: output lead @ 6.3000 GHz, antisymmetric class: 4 poles (resid 6.9e-04), pure-launch resid 7.8e-16, cross-power +7.3e-05: k +38.13-0.012j (lam 165 nm, centre 0.00, edge 0.92, F 7.471e-01, sv2 2.8e-04); k +23.40-0.015j (lam 269 nm, centre 0.04, edge 0.04, F 6.650e-01, sv2 6.5e-04); k +5.49-0.048j (lam 1144 nm, centre 0.14, edge 0.18, F 1.846e-01, sv2 5.9e-05); k -5.48+0.072j (lam 1147 nm, centre 0.14, edge 0.18, sv2 1.3e-04)
+[ipbend:fan151] channel 6.300: pure-BV launch (sources 260, 269; |c| 12.004/11.986) purity {'+30.17/um': 4.4187200425401674e-11, '-4.15/um': 0.9999999999558129}; P_inc 5.2268e-01; MSSW bulk mode = m1 (k +22.18/um)
+[ipswitch:fan151] 6.300: E-lead basis BV k -4.14-0.018j; EX k +30.18-0.021j; e2 k +4.17-0.030j; e3 k -28.77+0.279j (pencil resid 6.6e-04); straight reference: T_BV 0.9172, calorimetric T_E 0.9208, exchange share 9.325703988586769e-09
+[ipfan:fan151] calibration 127s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.3000 GHz: T_N 0.1118 T_E 0.1018 T_S 0.1118 T_Nc 0.1503 T_Ec 0.1067 T_Sc 0.1503 R 0.5394 loss 0.0532 modes {N_S0: 0.003, N_MS: 0.112, N_S2: 0.003, N_A3: 0.006, N_A4: 0.024, N_A5: 0.002, S_S0: 0.003, S_MS: 0.112, S_S2: 0.003, S_A3: 0.006, S_A4: 0.024, S_A5: 0.002, E_BV: 0.102, E_EX: 0.005} | 255.4 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.320']
+2026-11-04 19:50:41 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:50:41 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:50:41 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:50:41 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:50:41 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:50:41 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:50:41 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.320: BV-lead waves from one line source: k +30.50-0.021j /um (0.550 fwd) | k -3.86-0.018j /um (0.449 fwd) | k +3.85+0.014j /um (0.001) | k -0.11-1.725j /um (0.000)
+2026-11-04 19:51:58 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:51:58 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:51:58 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:51:58 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:51:58 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:51:58 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:51:58 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.320: output lead @ 6.3200 GHz, symmetric class: 3 poles (resid 2.4e-04), pure-launch resid 8.5e-16, cross-power +9.5e-05: k +38.31-0.012j (lam 164 nm, centre 0.00, edge 0.92, F 7.476e-01, sv2 3.0e-05); k +22.49-0.026j (lam 279 nm, centre 0.98, edge 0.01, F 5.221e-01, sv2 1.8e-03); k +19.78-0.009j (lam 318 nm, centre 0.94, edge 0.10, F 6.292e-01, sv2 4.5e-03)
+[ipbend:fan151] 6.320: output lead @ 6.3200 GHz, antisymmetric class: 4 poles (resid 7.4e-04), pure-launch resid 8.3e-16, cross-power +6.6e-05: k +38.31-0.012j (lam 164 nm, centre 0.00, edge 0.92, F 7.474e-01, sv2 2.3e-04); k +23.63-0.015j (lam 266 nm, centre 0.03, edge 0.04, F 6.652e-01, sv2 6.1e-04); k +6.27-0.042j (lam 1003 nm, centre 0.14, edge 0.18, F 2.097e-01, sv2 6.2e-05); k -6.29+0.059j (lam 999 nm, centre 0.14, edge 0.18, sv2 1.4e-04)
+[ipbend:fan151] channel 6.320: pure-BV launch (sources 260, 269; |c| 11.761/11.743) purity {'+30.50/um': 7.18837325081564e-11, '-3.86/um': 0.9999999999281162}; P_inc 5.2538e-01; MSSW bulk mode = m1 (k +22.49/um)
+[ipswitch:fan151] 6.320: E-lead basis BV k -3.85-0.018j; EX k +30.51-0.021j; e2 k +3.91+0.023j; e3 k -28.50+0.568j (pencil resid 6.4e-04); straight reference: T_BV 0.9172, calorimetric T_E 0.9206, exchange share 1.2723419447164923e-08
+[ipfan:fan151] calibration 145s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.3200 GHz: T_N 0.0944 T_E 0.1070 T_S 0.0944 T_Nc 0.1326 T_Ec 0.1108 T_Sc 0.1326 R 0.5724 loss 0.0515 modes {N_S0: 0.004, N_MS: 0.094, N_S2: 0.003, N_A3: 0.005, N_A4: 0.023, N_A5: 0.003, S_S0: 0.004, S_MS: 0.094, S_S2: 0.003, S_A3: 0.005, S_A4: 0.023, S_A5: 0.003, E_BV: 0.107, E_EX: 0.004} | 267.3 s
+[ipfan:fan151] mesh 961x751 @ 10 nm, design 151x151 at x[360,511) y[300,451), input y(358, 393); N/S leads x(418, 453), E lead y(358, 393); modal windows N y(511, 591) S y(161, 241) (flipped) E x(571, 701); bias 150 mT at 0 deg; channels ['6.340']
+2026-11-04 19:55:08 NeuralMag:INFO [1;37;32m[Mesh] 2D, 961 x 751 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:55:08 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:55:08 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:55:08 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:55:08 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:55:09 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:55:09 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.340: BV-lead waves from one line source: k +30.83-0.020j /um (0.532 fwd) | k -3.57-0.018j /um (0.466 fwd) | k +3.58+0.009j /um (0.002) | k +0.00-1.722j /um (0.000)
+2026-11-04 19:56:27 NeuralMag:INFO [1;37;32m[Mesh] 2D, 85 x 550 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-11-04 19:56:27 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-11-04 19:56:27 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-11-04 19:56:27 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-11-04 19:56:27 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-11-04 19:56:27 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-11-04 19:56:27 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+[ipbend:fan151] 6.340: output lead @ 6.3400 GHz, symmetric class: 3 poles (resid 2.4e-04), pure-launch resid 4.3e-16, cross-power +8.1e-05: k +38.49-0.012j (lam 163 nm, centre 0.00, edge 0.92, F 7.479e-01, sv2 2.7e-05); k +22.79-0.026j (lam 276 nm, centre 0.98, edge 0.01, F 5.244e-01, sv2 1.7e-03); k +20.02-0.009j (lam 314 nm, centre 0.95, edge 0.10, F 6.311e-01, sv2 4.2e-03)
+[ipbend:fan151] 6.340: output lead @ 6.3400 GHz, antisymmetric class: 4 poles (resid 7.4e-04), pure-launch resid 1.1e-15, cross-power +6.8e-05: k +38.49-0.012j (lam 163 nm, centre 0.00, edge 0.92, F 7.477e-01, sv2 1.5e-04); k +23.87-0.015j (lam 263 nm, centre 0.03, edge 0.04, F 6.654e-01, sv2 4.9e-04); k +6.96-0.038j (lam 903 nm, centre 0.14, edge 0.18, F 2.318e-01, sv2 6.9e-05); k -6.97+0.019j (lam 902 nm, centre 0.14, edge 0.18, sv2 3.3e-04)
+[ipbend:fan151] channel 6.340: pure-BV launch (sources 260, 269; |c| 11.446/11.430) purity {'+30.83/um': 7.772791850330615e-11, '-3.57/um': 0.9999999999222722}; P_inc 5.2574e-01; MSSW bulk mode = m1 (k +22.79/um)
+[ipswitch:fan151] 6.340: E-lead basis BV k -3.57-0.018j; EX k +30.83-0.021j; e2 k +3.59+0.057j; e3 k -29.14+0.677j (pencil resid 5.2e-04); straight reference: T_BV 0.9176, calorimetric T_E 0.9206, exchange share 1.0146275511500918e-08
+[ipfan:fan151] calibration 148s
+[ipfan:fan151] fixed-geometry check (all-solid design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[ipfan:fan151] fixed-geometry check (all-void design): 24 DRC cells raw, 0 after legalisation (24 cells changed)
+[spec-ip] 6.3400 GHz: T_N 0.0798 T_E 0.1302 T_S 0.0798 T_Nc 0.1141 T_Ec 0.1322 T_Sc 0.1141 R 0.5904 loss 0.0492 modes {N_S0: 0.004, N_MS: 0.080, N_S2: 0.003, N_A3: 0.004, N_A4: 0.020, N_A5: 0.002, S_S0: 0.004, S_MS: 0.080, S_S2: 0.003, S_A3: 0.004, S_A4: 0.020, S_A5: 0.002, E_BV: 0.130, E_EX: 0.002} | 252.4 s

@@ -1,0 +1,9 @@
+{
+ "mode": "arc",
+ "R_cells": 75.5,
+ "R1": 75.5,
+ "R2": 75.5,
+ "width": 35,
+ "inset_nm": 8.0,
+ "n_solid_rbf": 135
+}
